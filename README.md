@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة chameleon للغة APL
 
 محرك قوالب سريع. كلمات عربية للغة APL تلف حزمة Python الحقيقية `chameleon`.
